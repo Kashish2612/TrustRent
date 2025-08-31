@@ -1,0 +1,137 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+  }
+  
+ 
+  .containet {
+   
+    margin: auto;
+    padding: 20px;
+  }
+  
+ 
+  .first-col {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .form-label {
+    font-weight: bold;
+    color: #555;
+  }
+  
+  .form-control {
+    border-radius: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 100%;
+  }
+  
+ 
+  .btn-primary {
+    background-color: #007bff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .btn-primary:hover {
+    background-color: #0056b3;
+  }
+  
+  
+  
+  
+  
+  .last_row {
+    background-color: #f1f1f1;
+    padding: 40px;
+    border-radius: 8px;
+    margin-top: 30px;
+  }
+  
+  .row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .col-md-4 {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  h4 {
+    font-size: 22px;
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  p {
+    color: #555;
+    font-size: 16px;
+  }
+  
+ 
+  @media (max-width: 768px) {
+    .row {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .col-md-4 {
+      width: 100%;
+      padding: 10px;
+    }
+  
+    .first-col {
+      padding: 20px;
+    }
+  } 
+
+
+
+  /* body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+  }
+  .first-col{
+    background-color: #f8f9fa;
+    height: 550px;
+    width: 550px;
+    position: relative;
+    left: 155px;
+    top:171px;
+    border-radius: 20px;
+  }
+  .img-fluld{
+    border-radius: 20px;
+  }
+  .last_row{
+width: 60px ;
+position: relative;
+left: 350px;
+top:50px;
+height: 200px;
+padding-bottom: 10px;
+background-color:#ffefdd;
+  } */
+
+  
